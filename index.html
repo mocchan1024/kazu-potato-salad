@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カズさんのポテトサラダ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Yusei+Magic&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+
+    <div id="main-content">
+    <header>
+        <div class="hero">
+            <div class="hero-slideshow-container">
+                <img src="36489_0 2 2.png" alt="ハンバーグ定食" class="hero-slide-image hero-image-1">
+                <img src="36479_0.png" alt="唐揚げ定食" class="hero-slide-image hero-image-2">
+            </div>
+        </div>
+    </header>
+
+    <section id="about-us" class="about-us-section">
+        <h2 class="about-us-title">ようこそ「カズさんのポテトサラダ」へ。</h2>
+        <div class="about-us-content">
+            <p>心地よい空間で、親しみやすいスタッフが笑顔とともにお迎えします。<br>看板メニューのポテトサラダをはじめ、<br>真心を込めた手づくり料理を一皿ずつ丁寧にご用意しております。</p>
+            <p>ひとくちごとに会話が弾み、帰り際にはきっと——<br>「次はいつ行こうか」と心が躍る。</p>
+            <p>そんなお店であり続けることを目指しています。</p>
+        </div>
+    </section>
+
+    <!-- 今日はなにたべる？ガチャ機能セクション -->
+    <section id="what-to-eat">
+        <h2 class="section-title">今日はなにたべる？</h2>
+        <p class="section-description">金額と時間帯、お酒の有無を選んで、今日の気分にぴったりのメニューを見つけよう！</p>
+
+        <div class="slot-controls">
+            <div class="control-group">
+                <label for="price-select">予算:</label>
+                <select id="price-select">
+                    <option value="500">〜500円</option>
+                    <option value="700">〜700円</option>
+                    <option value="1000">〜1000円</option>
+                    <option value="1200">〜1200円</option>
+                    <option value="1500">〜1500円</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label>時間帯:</label>
+                <input type="radio" id="time-lunch" name="time-slot" value="ランチ" checked>
+                <label for="time-lunch">ランチ</label>
+                <input type="radio" id="time-dinner" name="time-slot" value="ディナー">
+                <label for="time-dinner">ディナー</label>
+            </div>
+
+            <div class="control-group">
+                <input type="checkbox" id="alcohol-pairing">
+                <label for="alcohol-pairing">お酒を飲む予定です</label>
+            </div>
+
+            <button id="spin-button" class="action-button">ガチャを回す！</button>
+        </div>
+
+        <div class="slot-display-area">
+            <div id="result-display" class="result-display-single-box"></div>
+        </div>
+    </section>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#what-to-eat">今日はなにたべる？</a></li>
+            <li><a href="#menu">メニュー</a></li>
+            <li><a href="#about-us">お店紹介</a></li>
+            <li><a href="#access">アクセス</a></li>
+            <li class="nav-sns-icons-wrapper">
+                <a href="https://lin.ee/WPw7kke" target="_blank" rel="noopener noreferrer" aria-label="LINEで友達追加">
+                    <img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="LINE">
+                </a>
+                <a href="https://www.instagram.com/kazunopotesara/" target="_blank" rel="noopener noreferrer" aria-label="Instagramでフォロー">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+
+    <!-- メニューセクション -->
+    <section id="menu">
+            <h2 class="section-title">メニュー</h2>
+            <p class="section-description">カズさんのポテトサラダ自慢のメニューをご紹介します。<br>ランチからディナーまで、お好みに合わせてお楽しみください。</p>
+        <div class="menu-gallery">
+            <div class="menu-item-zoom">
+                <img src="images/menu/menu_1.png" alt="ランチメニュー" class="hover-shadow cursor" data-index="0" onclick="openModal(0)">
+            </div>
+            <div class="menu-item-zoom">
+                <img src="images/menu/menu_2.png" alt="ディナーメニュー" class="hover-shadow cursor" data-index="1" onclick="openModal(1)">
+            </div>
+            <div class="menu-item-zoom">
+                <img src="images/menu/menu_3.png" alt="ドリンクメニュー" class="hover-shadow cursor" data-index="2" onclick="openModal(2)">
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- お店の雰囲気ギャラリーセクション -->
+        <section id="gallery">
+            <h2 class="section-title">お店の雰囲気</h2>
+            <p class="gallery-description">カズさんのポテトサラダは、温かい雰囲気と美味しい料理で皆様をお迎えします。<br>お店の様子を写真でご覧ください。</p>
+        </section>
+
+        <!-- イメージスライダーセクション -->
+        <section id="image-slider">
+            <div class="slider-container">
+                <div class="slider-track">
+                    <div class="slider-item"><img src="images/store/S__44474391_0.jpg" alt="イメージ1"></div>
+                    <div class="slider-item"><img src="images/store/S__44474399_0.jpg" alt="イメージ2"></div>
+                    <div class="slider-item"><img src="images/store/LINE_ALBUM_い_250716_11.jpg" alt="イメージ3"></div>
+                    <div class="slider-item"><img src="images/store/S__44474384_0.jpg" alt="イメージ4"></div>
+                    <!-- 無限ループのために画像を複製 -->
+                    <div class="slider-item"><img src="images/store/S__44474391_0.jpg" alt="イメージ1"></div>
+                    <div class="slider-item"><img src="images/store/S__44474399_0.jpg" alt="イメージ2"></div>
+                    <div class="slider-item"><img src="images/store/LINE_ALBUM_い_250716_11.jpg" alt="イメージ3"></div>
+                    <div class="slider-item"><img src="images/store/S__44474384_0.jpg" alt="イメージ4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- アクセス・店舗情報セクション -->
+        <section id="access">
+            <h2 class="section-title">アクセス・店舗情報</h2>
+            <div class="access-container">
+                <div class="access-info">
+                    <h3>カズさんのポテトサラダ</h3>
+                    <p class="open-date">7/3 NEW OPEN！</p>
+                    <p><strong>所在地:</strong> 北九州市八幡西区鷹の巣1-13-19</p>
+                    <p><strong>アクセス:</strong> 筑豊電鉄 穴生駅より徒歩約3分（約270 m）</p>
+                    <p><strong>営業時間:</strong> 昼 11:00-14:00 ｜ 夜 16:00-22:00</p>
+                    <p><strong>電話番号:</strong> <a href="tel:093-631-2177">093-631-2177</a></p>
+                </div>
+                <div class="access-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.7900000000004!2d130.7777777!3d33.8888888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35432a0000000000%3A0x0000000000000000!2s%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%E5%85%AB%E5%B9%A1%E8%A5%BF%E5%8C%BA%E9%B7%B9%E3%81%AE%E5%B7%A31-13-19!5e0!3m2!1sja!2sjp!4v1678901234567!5m2!1sja!2sjp" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="sns-icon-container-access">
+                        <p>SNSはこちら</p>
+                        <a href="https://lin.ee/WPw7kke" target="_blank" rel="noopener noreferrer" class="sns-icon-link">
+                            <img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="LINEで友達追加">
+                        </a>
+                        <a href="https://www.instagram.com/kazunopotesara/" target="_blank" rel="noopener noreferrer" class="sns-icon-link">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <footer>
+        <p>&copy; 2025 Kazusan no Poteto Sarada. All rights reserved.</p>
+    </footer>
+
+<!-- モーダル -->
+<div id="menu-modal" class="modal hidden">
+  <button class="close-btn">✕</button>
+  <button class="prev-btn">←</button>
+  <img id="modal-image" src="" />
+  <button class="next-btn">→</button>
+</div>
